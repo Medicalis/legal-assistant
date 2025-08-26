@@ -1,0 +1,3 @@
+[EXEMPLE] Document de test - TVA
+La taxe sur la valeur ajoutée (TVA) doit être déclarée et payée avant le 20 du mois suivant.
+Pénalités: retard 10% pour moins d'un mois, 30% jusqu'à 3 mois, 50% au-delà.

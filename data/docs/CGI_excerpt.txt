@@ -1,0 +1,6 @@
+[EXTRAIT SIMPLIFIÉ] Code Général des Impôts (CGI) - Extrait
+
+Article X - Déclaration et paiement de la TVA :
+La taxe sur la valeur ajoutée (TVA) est due par l'assujetti. La déclaration périodique doit être déposée et le paiement effectué au plus tard le 20 du mois suivant la période d'imposition.
+
+Notes : Extrait simplifié pour tests. Remplacer par le texte officiel harmonisé lors du déploiement.
